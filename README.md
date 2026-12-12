@@ -1,3 +1,5 @@
+> Imported copy of [github/explore](https://github.com/github/explore) by github, kept for reference.
+
 # GitHub Explore
 
 This repository houses all of the community-curated content for GitHub Topics and Collections.
